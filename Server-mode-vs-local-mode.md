@@ -12,6 +12,6 @@ This host can only be used as a client!
 ```
 Otherwise, your instance of `Hexapode` is running locally (in local mode).
 ### Getting the mode programmatically
-Simply call `isClient()` on an instance of `Hexapode` to get a boolean which is true if this instance is running in client mode.
+Simply call `isClient()` on an instance of `Hexapode` to get a boolean which is true if the instance is running in client mode.
 ## Differences
 The most important thing to remember when using _client mode_ is to call `connectToDevServer` right after requesting the instance for the first time. Before calling `connectToDevServer` in client mode, every command will fail with an `IllegalStateException`.

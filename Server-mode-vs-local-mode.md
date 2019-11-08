@@ -15,3 +15,13 @@ Otherwise, your instance of `Hexapode` is running locally (in local mode).
 Simply call `isClient()` on an instance of `Hexapode` to get a boolean which is true if the instance is running in client mode.
 ## Differences
 The most important thing to remember when using _client mode_ is to call `connectToDevServer` right after requesting the instance for the first time. Before calling `connectToDevServer` in client mode, every command will fail with an `IllegalStateException`.
+
+Although the methods in `Hexapode` behave largely the same in both modes, there are some differences to take into account. These are listed in the table below:
+
+| Method                                                                                     | Local mode                                | Client mode                                                       |
+|--------------------------------------------------------------------------------------------|-------------------------------------------|-------------------------------------------------------------------|
+| `getClient()`                                                                              | Fails throwing an `IllegalStateException` | Returns the shared instance of the Singleton (like getInstance()) |
+|  `connectToDevServer(String hostname)` and `connectToDevServer(String hostname, int port)` | Fails throwing an `IllegalStateException` | Connects to the DevServer (see JavaDoc)                           |
+| `isClient()`                                                                               | Returns `false`                           | Returns `true`                                                    |
+
+All other methods should behave the same if used properly (see documentation).

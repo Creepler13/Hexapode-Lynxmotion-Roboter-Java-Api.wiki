@@ -6,7 +6,7 @@ If you used `Hexapode.getClient()` the first time you requested an instance of `
 
 However, if you used `Hexapode.getInstance()` the first time you requested an instance of `Hexapode`, it depends on whether Pi4J could be found and loaded. If Pi4J can not be found, `getInstance` automatically assumes your device not to be a Hexapod, enters client mode and prints the following to the console:
 ```
-Pi4J was not found! This is normal if you are not using this API on a hexapod."
+Pi4J was not found! This is normal if you are not using this API on a hexapod.
 On a hexapod, make sure that you have added Pi4J to the classpath.
 This host can only be used as a client!
 ```
